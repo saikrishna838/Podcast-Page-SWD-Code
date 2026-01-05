@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" integrity="sha384-JcKb8q3iqJ61gNV9KGb8thSsNjpSL0n8PARn9HuZOnIxN0hoP+VmmDGMN5t9UJ0Z" crossorigin="anonymous">
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js" integrity="sha384-9/reFTGAW83EW2RDu2S0VKaIzap3H66lZH81PoYlFhbGU+6BZp6G7niu735Sk7lN" crossorigin="anonymous"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js" integrity="sha384-B4gt1jrGC7Jh4AgTPSdUtOBvfO8shuf57BaghqFfPlYxofvL8/KUEfYiJOMMV+rV" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="sectionhomepage">
+        <h1 class="podcast-home"> Podcast Home Page:</h1>
+        <div class="podcast-image">
+            <h1 class="podcast-heading">Podcasts</h1>
+        </div>
+
+        <div class="d-flex flex-row">
+            <div class="puri-card" onclick="display('sectionpuripage')">
+                <img src="https://d1tgh8fmlzexmh.cloudfront.net/ccbp-static-website/puri-jagannadh-img.png" class="puri" />
+                <h1 class="puri-name">Puri jagannadh</h1>
+                <p class="puri-episodes">24 Episodes</p>
+            </div>
+            <div class="puri-card" onclick="display('sectiontedxpage')">
+                <img src="https://d1tgh8fmlzexmh.cloudfront.net/ccbp-static-website/tedx-img.png" class="puri" />
+                <h1 class="puri-name">Tedx talks</h1>
+                <p class="puri-episodes">12 Episodes</p>
+            </div>
+        </div>
+
+
+        <div class="d-flex flex-row">
+            <div class="puri-card" onclick="display('sectionsadhgurupage')">
+                <img src="https://d1tgh8fmlzexmh.cloudfront.net/ccbp-static-website/sadhguru-img.png" class="puri" />
+                <h1 class="puri-name">Sadhguru</h1>
+                <p class="puri-episodes">49 Episodes</p>
+            </div>
+            <div class="puri-card" onclick="display('sectiononpurposepage')">
+                <img src="https://d1tgh8fmlzexmh.cloudfront.net/ccbp-static-website/on-purpose-img.png" class="puri" />
+                <h1 class="puri-name">On purpose</h1>
+                <p class="puri-episodes">49 Episodes</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="sectionpuripage">
+        <h1 class="puri-page-heading"> Podcast Puri jagannadh Page:</h1>
+        <div class="puri-podcast d-flex flex-row">
+            <img src="https://d1tgh8fmlzexmh.cloudfront.net/ccbp-static-website/puri-jagannadh-img.png" class="puri-image" />
+            <div class="spacing">
+                <p class="puri-para">Podcast</p>
+                <h1 class="puri-heading"> Puri Jagannadh Podcast</h1>
+                <p class="puri-para"> The Puri jagannadh podcast</p>
+            </div>
+        </div>
+        <div class="puri-molecular d-flex flex-row">
+            <img src="https://d1tgh8fmlzexmh.cloudfront.net/ccbp-static-website/puri-jagannadh-img.png" class="puri-image" />
+            <div class="spacing">
+                <h1 class="molecular-heading"> Molecular Gastronomy</h1>
+                <p class="molecular-para">Anything happens there it will not cook,....</p>
+                <p class="molecular-time">15 min</p>
+            </div>
+        </div>
+        <div class="puri-mysterious d-flex flex-row">
+            <img src="https://d1tgh8fmlzexmh.cloudfront.net/ccbp-static-website/puri-jagannadh-img.png" class="puri-image" />
+            <div class="spacing">
+                <h1 class="molecular-heading"> Mysterious book</h1>
+                <p class="molecular-para">The Voynich manuscript is the 15th century book,....</p>
+                <p class="molecular-time">12 min</p>
+            </div>
+        </div>
+        <div class="puri-predator d-flex flex-row">
+            <img src="https://d1tgh8fmlzexmh.cloudfront.net/ccbp-static-website/puri-jagannadh-img.png" class="puri-image" />
+            <div class="spacing">
+                <h1 class="molecular-heading"> Predator Drone</h1>
+                <p class="molecular-para">The most power full drone. It is 10 feet height....</p>
+                <p class="molecular-time">10 min</p>
+            </div>
+        </div>
+        <div class="puri-paella d-flex flex-row">
+            <img src="https://d1tgh8fmlzexmh.cloudfront.net/ccbp-static-website/puri-jagannadh-img.png" class="puri-image" />
+            <div class="spacing">
+                <h1 class="molecular-heading"> Paella</h1>
+                <p class="molecular-para">The national dish of spain. It was first star....</p>
+                <p class="molecular-time">6 min</p>
+            </div>
+        </div>
+        <div class="d-flex flex-row justify-content-end">
+            <button class="btn button-back" onclick="dispaly('sectionhomepage')">Back</button>
+        </div>
+    </div>
+
+
+    <div id="sectiontedxpage">
+        <h1 class="puri-page-heading"> Podcast Tedx Page:</h1>
+        <div class="puri-podcast d-flex flex-row">
+            <img src="https://d1tgh8fmlzexmh.cloudfront.net/ccbp-static-website/tedx-img.png" class="puri-image" />
+            <div class="spacing">
+                <p class="puri-para">Podcast</p>
+                <h1 class="puri-heading"> The Tedx Podcast</h1>
+                <p class="puri-para"> The Tedx podcast</p>
+            </div>
+        </div>
+        <div class="puri-molecular d-flex flex-row">
+            <img src="https://d1tgh8fmlzexmh.cloudfront.net/ccbp-static-website/tedx-img.png" class="puri-image" />
+            <div class="spacing">
+                <h1 class="molecular-heading"> The Science of friction</h1>
+                <p class="molecular-para">Triboblogy: it's a funny sounding word you might....</p>
+                <p class="molecular-time">12 min</p>
+            </div>
+        </div>
+        <div class="puri-mysterious d-flex flex-row">
+            <img src="https://d1tgh8fmlzexmh.cloudfront.net/ccbp-static-website/tedx-img.png" class="puri-image" />
+            <div class="spacing">
+                <h1 class="molecular-heading"> Unleash you</h1>
+                <p class="molecular-para">what can we learn from the world's most enduringly....</p>
+                <p class="molecular-time">8 min</p>
+            </div>
+        </div>
+        <div class="puri-predator d-flex flex-row">
+            <img src="https://d1tgh8fmlzexmh.cloudfront.net/ccbp-static-website/tedx-img.png" class="puri-image" />
+            <div class="spacing">
+                <h1 class="molecular-heading">3 psychological tricks</h1>
+                <p class="molecular-para">We all want to svae more money -- but overall,....</p>
+                <p class="molecular-time">10 min</p>
+            </div>
+        </div>
+        <div class="puri-paella d-flex flex-row">
+            <img src="https://d1tgh8fmlzexmh.cloudfront.net/ccbp-static-website/tedx-img.png" class="puri-image" />
+            <div class="spacing">
+                <h1 class="molecular-heading"> The case for stubborn</h1>
+                <p class="molecular-para">This decade is a moment of choice unlike any we....</p>
+                <p class="molecular-time">12 min</p>
+            </div>
+        </div>
+        <div class="d-flex flex-row justify-content-end">
+            <button class="btn button-back" onclick="dispaly('sectionhomepage')">Back</button>
+        </div>
+    </div>
+
+    <div id="sectionsadhgurupage">
+        <h1 class="puri-page-heading"> Podcast Sadhguru Page:</h1>
+        <div class="puri-podcast d-flex flex-row">
+            <img src="https://d1tgh8fmlzexmh.cloudfront.net/ccbp-static-website/sadhguru-img.png" class="puri-image" />
+            <div class="spacing">
+                <p class="puri-para">Podcast</p>
+                <h1 class="puri-heading"> The Sadhguru Podcast</h1>
+                <p class="puri-para"> The Sadhguru podcast</p>
+            </div>
+        </div>
+        <div class="puri-molecular d-flex flex-row">
+            <img src="https://d1tgh8fmlzexmh.cloudfront.net/ccbp-static-website/sadhguru-img.png" class="puri-image" />
+            <div class="spacing">
+                <h1 class="molecular-heading">Head or heart</h1>
+                <p class="molecular-para">Sadhguru shares his wisdom on how to make....</p>
+                <p class="molecular-time">16 min</p>
+            </div>
+        </div>
+        <div class="puri-mysterious d-flex flex-row">
+            <img src="https://d1tgh8fmlzexmh.cloudfront.net/ccbp-static-website/sadhguru-img.png" class="puri-image" />
+            <div class="spacing">
+                <h1 class="molecular-heading">How to equip yourself</h1>
+                <p class="molecular-para">Society and human interactions are going....</p>
+                <p class="molecular-time">13 min</p>
+            </div>
+        </div>
+        <div class="puri-predator d-flex flex-row">
+            <img src="https://d1tgh8fmlzexmh.cloudfront.net/ccbp-static-website/sadhguru-img.png" class="puri-image" />
+            <div class="spacing">
+                <h1 class="molecular-heading">How not to get irritated</h1>
+                <p class="molecular-para">How do you see an unpleasant spouse the....</p>
+                <p class="molecular-time">15 min</p>
+            </div>
+        </div>
+        <div class="puri-paella d-flex flex-row">
+            <img src="https://d1tgh8fmlzexmh.cloudfront.net/ccbp-static-website/sadhguru-img.png" class="puri-image" />
+            <div class="spacing">
+                <h1 class="molecular-heading">Isha Kriya</h1>
+                <p class="molecular-para">Rooted in the timeless wisdom if the yogic....</p>
+                <p class="molecular-time">16 min</p>
+            </div>
+        </div>
+        <div class="d-flex flex-row justify-content-end">
+            <button class="btn button-back" onclick="dispaly('sectionhomepage')">Back</button>
+        </div>
+    </div>
+
+
+    <div id="sectiononpurposepage">
+        <h1 class="puri-page-heading"> Podcast On Purpose Page:</h1>
+        <div class="puri-podcast d-flex flex-row">
+            <img src="https://d1tgh8fmlzexmh.cloudfront.net/ccbp-static-website/on-purpose-img.png" class="puri-image" />
+            <div class="spacing">
+                <p class="puri-para">Podcast</p>
+                <h1 class="puri-heading">On Purpose with Jay</h1>
+                <p class="puri-para"> The Jay Shetty podcast</p>
+            </div>
+        </div>
+        <div class="puri-molecular d-flex flex-row">
+            <img src="https://d1tgh8fmlzexmh.cloudfront.net/ccbp-static-website/on-purpose-img.png" class="puri-image" />
+            <div class="spacing">
+                <h1 class="molecular-heading">Patrick Bet David</h1>
+                <p class="molecular-para">Are you an entrepreneur or have dreams of mental....</p>
+                <p class="molecular-time">10 min</p>
+            </div>
+        </div>
+        <div class="puri-mysterious d-flex flex-row">
+            <img src="https://d1tgh8fmlzexmh.cloudfront.net/ccbp-static-website/on-purpose-img.png" class="puri-image" />
+            <div class="spacing">
+                <h1 class="molecular-heading">5 Techniques to cope</h1>
+                <p class="molecular-para">Does anxiety looms around every corner of your....</p>
+                <p class="molecular-time">4 min</p>
+            </div>
+        </div>
+        <div class="puri-predator d-flex flex-row">
+            <img src="https://d1tgh8fmlzexmh.cloudfront.net/ccbp-static-website/on-purpose-img.png" class="puri-image" />
+            <div class="spacing">
+                <h1 class="molecular-heading">Radhanath Swami ON</h1>
+                <p class="molecular-para">World-reowned spritual leader and philanthropist....</p>
+                <p class="molecular-time">12 min</p>
+            </div>
+        </div>
+        <div class="puri-paella d-flex flex-row">
+            <img src="https://d1tgh8fmlzexmh.cloudfront.net/ccbp-static-website/on-purpose-img.png" class="puri-image" />
+            <div class="spacing">
+                <h1 class="molecular-heading">3 Ways to let go</h1>
+                <p class="molecular-para">Do the opinions of others veer you from the core....</p>
+                <p class="molecular-time">13 min</p>
+            </div>
+        </div>
+        <div class="d-flex flex-row justify-content-end">
+            <button class="btn button-back" onclick="dispaly('sectionhomepage')">Back</button>
+        </div>
+    </div>
+
+
+
+
+    <script type="text/javascript" src="https://new-assets.ccbp.in/frontend/content/static-ccbp-ui-kit/static-ccbp-ui-kit.js"></script>
+</body>
+
+</html>
